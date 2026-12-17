@@ -13,3 +13,9 @@
 - Páginas com regras de segurança próprias (as duas dashs em `projetos/dashboards/`) liberam só o GTM, o Analytics e os endereços de conversão do Google Ads. Uma tag nova de outra empresa (ex.: Meta Pixel) precisa ser liberada nas regras dessas páginas (`vercel.json` e a `meta` de CSP da dash de Google Ads).
 - Não cole o trecho do Google Analytics (gtag) direto nas páginas.
 - Para medir um clique específico, marque o botão com `data-acao="nome-do-evento"`: o `analytics.js` envia o evento automaticamente.
+
+## Portfólio de sites (`projetos/sites/`)
+
+- Todo site do portfólio começa pelo **segmento da empresa**: na página do projeto, o selo "Segmento" fica logo acima do título (ex.: "Engenharia e construção · Fundações especiais"); nos cards da galeria de sites e da página `/projetos`, o primeiro rótulo do card é o segmento.
+- Sites feitos em Elementor (que podem sair do ar) entram como print da página inteira em `assets/img/sites/<nome>-pagina.webp`, mostrado numa moldura que rola, com botão de tela cheia (`assets/js/visualizador.js`) e link para o site no ar enquanto ele existir.
+- Sempre deixar claro o papel da Ana no projeto (ex.: bloco "Meu papel"), sem atribuir a ela crédito de partes que não fez.
