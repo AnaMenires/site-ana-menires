@@ -19,3 +19,4 @@
 - Todo site do portfólio começa pelo **segmento da empresa**: na página do projeto, o selo "Segmento" fica logo acima do título (ex.: "Engenharia e construção · Fundações especiais"); nos cards da galeria de sites e da página `/projetos`, o primeiro rótulo do card é o segmento.
 - Sites feitos em Elementor (que podem sair do ar) entram como print da página inteira em `assets/img/sites/<nome>-pagina.webp`, mostrado numa moldura que rola, com botão de tela cheia (`assets/js/visualizador.js`) e link para o site no ar enquanto ele existir.
 - Sempre deixar claro o papel da Ana no projeto (ex.: bloco "Meu papel"), sem atribuir a ela crédito de partes que não fez.
+- `/projetos/sites-que-desenvolvi` é o portfólio completo, com o card de todos os sites. `/projetos/sites` e a aba Sites de `/projetos` mostram só os 6 principais, com o botão "Ver todos os sites que desenvolvi". Site novo entra sempre no portfólio completo; nos principais, só se a Ana pedir.
