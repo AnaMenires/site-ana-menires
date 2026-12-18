@@ -165,7 +165,6 @@ html{scroll-behavior:smooth}
   .ptab[aria-selected="true"] svg{color:#F5B83D}
 }
 @media (prefers-reduced-motion: reduce){.ptab::after{transition:none}}
-.ver-todos{display:flex;justify-content:center;margin-top:40px}.ver-todos a{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;border:1px solid var(--line,#d9d2e6);color:var(--accent);text-decoration:none;font-weight:500;font-size:.95rem}.ver-todos a:hover{background:var(--accent);color:var(--accent-fg,#fff)}
 </style>
 <script src="/assets/js/analytics.js"></script>
 </head>
@@ -225,7 +224,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="pintro" id="pintro" aria-live="polite">
       <p data-k="todos">Todos os projetos, do anúncio ao sistema. Escolha uma categoria para filtrar.</p>
       <p data-k="trafego" hidden>Campanhas de Google Ads e Meta Ads com resultado medido até o fim do funil.</p>
-      <p data-k="sites" hidden>Páginas pensadas para quem chega pelo anúncio entender rápido e chamar no WhatsApp. <a href="/projetos/sites">Ver a galeria de sites →</a></p>
+      <p data-k="sites" hidden><b>Projetos selecionados.</b> Uma amostra dos sites e landing pages que desenvolvi, entre vários outros projetos que já entreguei. Páginas pensadas para quem chega pelo anúncio entender rápido e chamar no WhatsApp. <a href="/projetos/sites">Ver a galeria de sites →</a></p>
       <p data-k="dashboards" hidden>Dados de Google Ads e Meta Ads chegando sozinhos, em telas que ajudam a decidir. <a href="/projetos/dashboards">Ver a galeria de dashboards →</a></p>
       <p data-k="sistemas" hidden>Ferramentas próprias para organizar processos e tirar trabalho manual da equipe.</p>
     </div>
@@ -373,7 +372,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
 
     </div>
-    <p class="ver-todos"><a href="/projetos/sites-que-desenvolvi" data-acao="ver-todos-os-sites">Ver todos os sites que desenvolvi <span aria-hidden="true">→</span></a></p>
   </div>
 </main>
 
@@ -388,7 +386,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     tabs.forEach(function(t){var on=t.dataset.k===k;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on&&foco)t.focus();});
     cards.forEach(function(c){c.hidden=!(k==='todos'||c.dataset.cat===k);});
     intros.forEach(function(p){p.hidden=p.dataset.k!==k;});
-    var vt=document.querySelector('.ver-todos'); if(vt) vt.hidden=!(k==='todos'||k==='sites');
     var h=k==='todos'?'':'#'+k;
     if(location.hash!==h){try{history.replaceState(null,'',location.pathname+h);}catch(e){}}
   }
