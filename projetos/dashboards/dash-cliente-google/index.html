@@ -224,7 +224,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="campo periodo-wrap">
           <span class="rotulo">Período rápido</span>
           <button class="btn-periodo" id="btn-periodo" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="menu-periodo">
-            <span id="btn-periodo-txt">Últimos 7 dias</span>
+            <span id="btn-periodo-txt">Todo o período</span>
             <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
           </button>
           <div class="menu" id="menu-periodo" role="menu" hidden></div>
@@ -265,6 +265,7 @@ const MESES = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Ag
 const MES_CURTO = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
 
 const PRESETS = [
+  { id: 'max',         rotulo: 'Todo o período' },
   { id: 'hoje',        rotulo: 'Hoje' },
   { id: 'ontem',       rotulo: 'Ontem' },
   { id: 'ult7',        rotulo: 'Últimos 7 dias' },
@@ -278,7 +279,7 @@ const ROTULO_EXTRA = { mes: 'Mês selecionado', custom: 'Período personalizado'
 
 let dias = [];
 let hoje = null;
-let periodoAtual = 'ult7';
+let periodoAtual = 'max';
 
 // ── Formatação ──
 const nf  = (n, d = 0) => Number(n).toLocaleString('pt-BR', { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -314,6 +315,7 @@ const entre = (a, b) => dias.filter(r => r.data >= a && r.data <= b);
 function intervalo(id) {
   const h = hojeLocal(), y = h.getFullYear(), m = h.getMonth();
   switch (id) {
+    case 'max':         return dias.length ? { ini: dias[0].data, fim: dias[dias.length - 1].data, max: true } : null;
     case 'ontem':       return { ini: addDias(h, -1), fim: addDias(h, -1) };
     case 'ult7':        return { ini: addDias(h, -7), fim: addDias(h, -1) };
     case 'ult14':       return { ini: addDias(h, -14), fim: addDias(h, -1) };
@@ -406,9 +408,10 @@ function aplicar() {
   const it = intervalo(periodoAtual);
   if (!it) { per.append('Escolha a data de início e fim e clique em Aplicar.'); renderGeral([], null, null, {}); return; }
   const lista = entre(it.ini, it.fim);
+  per.append('Exibindo: ', el('strong', null, dataBR(it.ini) + (nDias(it.ini, it.fim) > 1 ? ' a ' + dataBR(it.fim) : '')));
+  if (it.max) { per.appendChild(el('span', 'periodo-comp', 'todo o histórico da conta')); renderGeral(lista, somar(lista), null, { ini: it.ini, fim: it.fim }); return; }
   const ant = anteriorDe(it), listaAnt = entre(ant.ini, ant.fim);
-  per.append('Exibindo: ', el('strong', null, dataBR(it.ini) + (nDias(it.ini, it.fim) > 1 ? ' a ' + dataBR(it.fim) : '')),
-    el('span', 'periodo-comp', 'comparado com ' + dataBR(ant.ini) + (nDias(ant.ini, ant.fim) > 1 ? ' a ' + dataBR(ant.fim) : '')));
+  per.appendChild(el('span', 'periodo-comp', 'comparado com ' + dataBR(ant.ini) + (nDias(ant.ini, ant.fim) > 1 ? ' a ' + dataBR(ant.fim) : '')));
   renderGeral(lista, somar(lista), listaAnt.length ? somar(listaAnt) : null, { ini: it.ini, fim: it.fim });
 }
 
