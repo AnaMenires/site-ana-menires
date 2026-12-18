@@ -268,17 +268,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="f-grupo" data-grupo="tec"><span class="f-rot">Como foi feito</span>
         <button type="button" class="f on" data-v="todos" aria-pressed="true">Todos</button><button type="button" class="f" data-v="ia" aria-pressed="false">Código com IA</button><button type="button" class="f" data-v="elementor" aria-pressed="false">Elementor</button><button type="button" class="f" data-v="codigo" aria-pressed="false">Código à mão</button>
       </div>
-      <div class="f-grupo" data-grupo="papel"><span class="f-rot">Meu papel</span>
-        <button type="button" class="f on" data-v="todos" aria-pressed="true">Todos</button><button type="button" class="f" data-v="eu" aria-pressed="false">Fiz sozinha</button><button type="button" class="f" data-v="liderei" aria-pressed="false">Liderei</button><button type="button" class="f" data-v="equipe" aria-pressed="false">Em equipe</button>
-      </div>
       <p class="f-conta" aria-live="polite">Mostrando <b>26</b> projetos</p>
     </div>
   </div>
   <div class="wrap">
     <div class="gal-head">
       <p class="label">Os projetos</p>
-      <h2>Os melhores primeiro.</h2>
-      <p>Os mais completos e bem acabados estão no topo. Use os filtros para ver por tecnologia ou pelo meu papel em cada projeto.</p>
+      <h2>Todos os projetos.</h2>
     </div>
     <p class="vazio" hidden>Nenhum projeto com essa combinação. <button type="button" class="limpar">Limpar filtros</button></p>
     <div class="grid">
@@ -714,17 +710,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <script>
 (function(){
-  var cards=[].slice.call(document.querySelectorAll('.grid .card')), estado={tec:'todos',papel:'todos'};
+  var cards=[].slice.call(document.querySelectorAll('.grid .card')), estado={tec:'todos'};
   var conta=document.querySelector('.f-conta b'), vazio=document.querySelector('.vazio');
   document.querySelectorAll('[data-total]').forEach(function(e){e.textContent=cards.length;});
   function aplicar(){
     var n=0;
-    cards.forEach(function(c){var ok=(estado.tec==='todos'||c.dataset.tec===estado.tec)&&(estado.papel==='todos'||c.dataset.papel===estado.papel);c.hidden=!ok;if(ok)n++;});
+    cards.forEach(function(c){var ok=(estado.tec==='todos'||c.dataset.tec===estado.tec);c.hidden=!ok;if(ok)n++;});
     conta.textContent=n; conta.parentNode.lastChild.textContent=n===1?' projeto':' projetos'; vazio.hidden=n>0;
     document.querySelectorAll('.f-grupo').forEach(function(g){g.querySelectorAll('.f').forEach(function(b){var on=b.dataset.v===estado[g.dataset.grupo];b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});});
   }
   document.querySelectorAll('.f-grupo').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.f');if(!b)return;estado[g.dataset.grupo]=b.dataset.v;aplicar();});});
-  document.querySelector('.limpar').addEventListener('click',function(){estado={tec:'todos',papel:'todos'};aplicar();});
+  document.querySelector('.limpar').addEventListener('click',function(){estado={tec:'todos'};aplicar();});
 })();
 </script>
 </body>
