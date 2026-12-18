@@ -138,6 +138,79 @@ html{scroll-behavior:smooth}
 @media (max-width:420px){ .nav a[href="#como-faco"]{display:none} }
 @media (max-width:400px){ .brand b{font-size:1.15rem} .btn-top{padding:7px 14px} }
 @media (prefers-reduced-motion: reduce){ .card,.abrir span{transition:none} }
+
+/* Hero do portfólio */
+.hp{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:stretch;position:relative}
+.hp-txt{padding:48px 0 64px}
+.hp-tag{display:inline-flex;align-items:center;gap:10px;margin:26px 0 0;padding:6px 14px;border:1px solid var(--hero-line);border-radius:999px;font-size:.78rem;letter-spacing:.06em;color:var(--hero-muted)}
+.hp-tag span{width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(245,184,61,.18)}
+.hp h1{font-family:var(--display);font-weight:500;font-size:clamp(3rem,6.6vw,5.4rem);line-height:.98;margin:18px 0 20px;letter-spacing:-.01em}
+.hp h1 .hp-n{color:var(--amber);font-weight:600}
+.hp h1 em{font-style:italic;color:var(--hero-muted)}
+.hp-lead{color:var(--hero-muted);font-size:1.05rem;max-width:520px;margin:0}
+.hp-num{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:34px 0 0;padding:22px 0 0;border-top:1px solid var(--hero-line);max-width:560px}
+.hp-num b{display:block;font-family:var(--display);font-size:2.4rem;font-weight:600;line-height:1;color:var(--hero-fg)}
+.hp-num span{display:block;margin-top:6px;font-size:.78rem;line-height:1.35;color:var(--hero-muted)}
+.hp-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:32px}
+.hp-btn{display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:#2A1640;text-decoration:none;font-weight:600;font-size:.92rem;padding:12px 22px;border-radius:999px}
+.hp-btn:hover{filter:brightness(1.06)}
+.hp-link{color:var(--hero-fg);font-size:.92rem;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--hero-line)}
+.hp-btn:focus-visible,.hp-link:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.hp-mosaico{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:16px;height:600px;overflow:hidden;align-self:end;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%)}
+.mz-col{display:flex;flex-direction:column;gap:16px;animation:mz-sobe 60s linear infinite}
+.mz-rev{animation-name:mz-desce;margin-top:-120px}
+.mz{margin:0;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 18px 40px rgba(10,4,20,.35);border:1px solid rgba(255,255,255,.12)}
+.mz-bar{display:flex;gap:5px;padding:7px 10px;background:#F1ECF8}
+.mz-bar i{width:7px;height:7px;border-radius:50%;background:#D9C8F5}
+.mz img{display:block;width:100%;height:auto;aspect-ratio:960/522;object-fit:cover;object-position:top}
+@keyframes mz-sobe{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+@keyframes mz-desce{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+@media (prefers-reduced-motion: reduce){.mz-col{animation:none}}
+@media (max-width:980px){.hp{grid-template-columns:1fr;gap:0}.hp-mosaico{height:260px;grid-template-columns:1fr 1fr 1fr;margin-bottom:-1px}.mz-col:nth-child(2){display:flex}.hp-txt{padding:36px 0 28px}}
+@media (max-width:560px){.hp-num{grid-template-columns:1fr 1fr}.hp-num li:last-child{grid-column:1/-1}.hp-mosaico{grid-template-columns:1fr 1fr;height:220px}}
+
+/* Filtros */
+.galeria{padding:0 0 88px}
+.filtros{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.filtros-in{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;padding-top:14px;padding-bottom:14px}
+.f-grupo{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.f-rot{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-right:6px}
+.f{border:1px solid var(--line);background:var(--surface);color:var(--fg);font:500 .8rem var(--body);padding:6px 13px;border-radius:999px;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.f:hover{border-color:var(--accent)}
+.f.on{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
+.f:focus-visible,.limpar:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.f-conta{margin:0 0 0 auto;font-size:.82rem;color:var(--muted)}
+.f-conta b{color:var(--fg)}
+.gal-head{max-width:680px;padding:56px 0 34px}
+.gal-head .label{color:var(--accent)}
+.gal-head h2{font-family:var(--display);font-weight:500;font-size:clamp(2rem,4vw,2.8rem);line-height:1.1;margin:10px 0 12px}
+.gal-head p{margin:0;color:var(--muted)}
+.vazio{padding:20px 0;color:var(--muted)}
+.limpar{border:0;background:none;color:var(--accent);font:600 .95rem var(--body);text-decoration:underline;cursor:pointer;padding:0}
+.card[hidden]{display:none}
+@media (min-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.card h2{font-size:1.6rem}.corpo{padding:20px 22px 22px}}
+@media (max-width:820px){.filtros{position:static}.f-conta{margin-left:0;width:100%}.gal-head{padding:40px 0 24px}}
+
+/* Formação */
+.edu{padding:80px 0;background:var(--hero);color:var(--hero-fg)}
+.edu-in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
+.edu .label{color:var(--amber)}
+.edu h2{font-family:var(--display);font-weight:500;font-size:clamp(2rem,4vw,2.9rem);line-height:1.08;margin:10px 0 14px}
+.edu-head p{margin:0;color:var(--hero-muted)}
+.edu-foto{margin:28px 0 0;max-width:240px}
+.edu-foto img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:16px;border:1px solid var(--hero-line)}
+.edu-foto figcaption{margin-top:8px;font-size:.78rem;color:var(--hero-muted)}
+.edu-cards{list-style:none;margin:0;padding:0;counter-reset:e}
+.edu-cards li{counter-increment:e;display:grid;grid-template-columns:44px 1fr;column-gap:14px;padding:18px 0;border-top:1px solid var(--hero-line)}
+.edu-cards li:last-child{border-bottom:1px solid var(--hero-line)}
+.edu-cards li::before{content:counter(e,decimal-leading-zero);grid-row:span 2;font-family:var(--display);font-size:1.5rem;color:var(--amber);line-height:1.1}
+.edu-cards b{font-size:1.05rem;font-weight:600}
+.edu-cards span{font-size:.88rem;color:var(--hero-muted)}
+.edu h3{font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--hero-muted);margin:34px 0 14px}
+.edu-tools{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.edu-tools li{font-size:.8rem;padding:5px 12px;border:1px solid var(--hero-line);border-radius:999px}
+@media (max-width:900px){.edu-in{grid-template-columns:1fr;gap:36px}.edu{padding:56px 0}.edu-foto{max-width:220px}}
 </style>
 <script src="/assets/js/analytics.js"></script>
 </head>
@@ -159,25 +232,58 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <b>Ana Menires</b>
       </a>
       <nav class="nav" aria-label="Navegação">
-        <a href="/">Início</a><a href="/projetos">Projetos</a><a href="/projetos/dashboards">Dashboards</a><a class="on" href="/projetos/sites">Sites</a><a href="#como-faco">Como eu faço</a>
+        <a href="/">Início</a><a href="/projetos">Projetos</a><a href="/projetos/dashboards">Dashboards</a><a class="on" href="/projetos/sites-que-desenvolvi">Sites</a><a href="#como-faco">Como eu faço</a><a href="#formacao">Formação</a>
       </nav>
       <a class="btn-top" href="https://wa.me/5585998559462?text=Ol%C3%A1%2C%20Ana!%20Vi%20seus%20sites%20e%20quero%20uma%20p%C3%A1gina%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Vamos conversar</a>
     </div>
-    <div class="intro">
-      <nav class="trilha" aria-label="Você está em">
-        <a href="/">Início</a><span aria-hidden="true">/</span><a href="/projetos">Projetos</a><span aria-hidden="true">/</span><a href="/projetos/sites">Sites</a><span aria-hidden="true">/</span><b aria-current="page">Todos os sites</b>
-      </nav>
-      <h1>Sites que desenvolvi.</h1>
-      <p>O portfólio completo: sites e landing pages que fiz sozinha pela Skale Online, que liderei para parceiros e em que trabalhei em equipe. Cada projeto mostra o segmento, o meu papel e como foi feito.</p>
+    <div class="hp">
+      <div class="hp-txt">
+        <nav class="trilha" aria-label="Você está em">
+          <a href="/">Início</a><span aria-hidden="true">/</span><a href="/projetos">Projetos</a><span aria-hidden="true">/</span><b aria-current="page">Sites que desenvolvi</b>
+        </nav>
+        <p class="hp-tag"><span></span>Portfólio de sites e landing pages</p>
+        <h1><span class="hp-n" data-total>26</span> sites que eu <em>desenvolvi.</em></h1>
+        <p class="hp-lead">Páginas para clínicas, indústrias, imobiliárias, comércio e serviços. Do texto ao código no ar, cada uma pensada para quem chega pelo anúncio e precisa entender rápido o que o negócio faz.</p>
+        <ul class="hp-num">
+          <li><b data-total>26</b><span>projetos no portfólio</span></li>
+          <li><b>14</b><span>segmentos atendidos</span></li>
+          <li><b>3</b><span>formas de construir: código com IA, Elementor e React</span></li>
+        </ul>
+        <div class="hp-acoes">
+          <a class="hp-btn" href="#projetos">Ver os projetos <span aria-hidden="true">↓</span></a>
+          <a class="hp-link" href="https://wa.me/5585998559462?text=Ol%C3%A1%2C%20Ana!%20Vi%20seus%20sites%20e%20quero%20uma%20p%C3%A1gina%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-acao="whatsapp-portfolio-sites">Quero um site assim <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hp-mosaico" aria-hidden="true">
+        <div class="mz-col"><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/innove-gestao-condominial-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/dra-andrea-meirelles-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/hope-reboque-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/nexa-odonto-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/clinica-peng-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/flash-extintores-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/innove-gestao-condominial-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/dra-andrea-meirelles-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/hope-reboque-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/nexa-odonto-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/clinica-peng-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/flash-extintores-thumb.webp" alt="" width="960" height="522" decoding="async"></figure></div>
+        <div class="mz-col mz-rev"><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/nexa-estetica-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/movlab-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/estudio-bela-mulher-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/clinica-moverti-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/lafaiete-tintas-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/gng-fundacoes-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/nexa-estetica-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/movlab-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/estudio-bela-mulher-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/clinica-moverti-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/lafaiete-tintas-thumb.webp" alt="" width="960" height="522" decoding="async"></figure><figure class="mz"><div class="mz-bar"><i></i><i></i><i></i></div><img src="/assets/img/sites/gng-fundacoes-thumb.webp" alt="" width="960" height="522" decoding="async"></figure></div>
+      </div>
     </div>
   </div>
 </header>
 
-<main class="galeria">
+<main class="galeria" id="projetos">
+  <div class="filtros" role="region" aria-label="Filtrar projetos">
+    <div class="wrap filtros-in">
+      <div class="f-grupo" data-grupo="tec"><span class="f-rot">Como foi feito</span>
+        <button type="button" class="f on" data-v="todos" aria-pressed="true">Todos</button><button type="button" class="f" data-v="ia" aria-pressed="false">Código com IA</button><button type="button" class="f" data-v="elementor" aria-pressed="false">Elementor</button><button type="button" class="f" data-v="codigo" aria-pressed="false">Código à mão</button>
+      </div>
+      <div class="f-grupo" data-grupo="papel"><span class="f-rot">Meu papel</span>
+        <button type="button" class="f on" data-v="todos" aria-pressed="true">Todos</button><button type="button" class="f" data-v="eu" aria-pressed="false">Fiz sozinha</button><button type="button" class="f" data-v="liderei" aria-pressed="false">Liderei</button><button type="button" class="f" data-v="equipe" aria-pressed="false">Em equipe</button>
+      </div>
+      <p class="f-conta" aria-live="polite">Mostrando <b>26</b> projetos</p>
+    </div>
+  </div>
   <div class="wrap">
+    <div class="gal-head">
+      <p class="label">Os projetos</p>
+      <h2>Os melhores primeiro.</h2>
+      <p>Os mais completos e bem acabados estão no topo. Use os filtros para ver por tecnologia ou pelo meu papel em cada projeto.</p>
+    </div>
+    <p class="vazio" hidden>Nenhum projeto com essa combinação. <button type="button" class="limpar">Limpar filtros</button></p>
     <div class="grid">
 
-      <a class="card" href="/projetos/sites/innove-gestao-condominial">
+      <a class="card" data-tec="ia" data-papel="eu" href="/projetos/sites/innove-gestao-condominial">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>lp.innovegestaocondominial.com.br</span></div>
           <img class="thumb" src="/assets/img/sites/innove-gestao-condominial-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -191,7 +297,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/nexa-estetica">
+      <a class="card" data-tec="ia" data-papel="eu" href="/projetos/sites/nexa-estetica">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>nexaestetica.skaleonline.com</span></div>
           <img class="thumb" src="/assets/img/sites/nexa-estetica-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -205,7 +311,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/dra-andrea-meirelles">
+      <a class="card" data-tec="ia" data-papel="liderei" href="/projetos/sites/dra-andrea-meirelles">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>clinicamoverti.com/dra-andrea-meirelles</span></div>
           <img class="thumb" src="/assets/img/sites/dra-andrea-meirelles-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -219,7 +325,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/movlab">
+      <a class="card" data-tec="ia" data-papel="liderei" href="/projetos/sites/movlab">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>clinicamoverti.com · MovLab</span></div>
           <img class="thumb" src="/assets/img/sites/movlab-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -233,7 +339,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/hope-reboque">
+      <a class="card" data-tec="ia" data-papel="eu" href="/projetos/sites/hope-reboque">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>hope-reboque.vercel.app</span></div>
           <img class="thumb" src="/assets/img/sites/hope-reboque-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -247,7 +353,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/estudio-bela-mulher">
+      <a class="card" data-tec="ia" data-papel="eu" href="/projetos/sites/estudio-bela-mulher">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>belamulher.skaleonline.com</span></div>
           <img class="thumb" src="/assets/img/sites/estudio-bela-mulher-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -261,7 +367,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/nexa-odonto">
+      <a class="card" data-tec="ia" data-papel="eu" href="/projetos/sites/nexa-odonto">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>nexaodonto.skaleonline.com</span></div>
           <img class="thumb" src="/assets/img/sites/nexa-odonto-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -275,7 +381,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/clinica-moverti">
+      <a class="card" data-tec="elementor" data-papel="liderei" href="/projetos/sites/clinica-moverti">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>clinicamoverti.com</span></div>
           <img class="thumb" src="/assets/img/sites/clinica-moverti-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -289,7 +395,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/clinica-peng">
+      <a class="card" data-tec="elementor" data-papel="liderei" href="/projetos/sites/clinica-peng">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>lp.clinicapeng.com.br</span></div>
           <img class="thumb" src="/assets/img/sites/clinica-peng-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -303,7 +409,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/lafaiete-tintas">
+      <a class="card" data-tec="elementor" data-papel="liderei" href="/projetos/sites/lafaiete-tintas">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>cnpj.lafaietetintas.com.br</span></div>
           <img class="thumb" src="/assets/img/sites/lafaiete-tintas-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -317,7 +423,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/flash-extintores">
+      <a class="card" data-tec="elementor" data-papel="eu" href="/projetos/sites/flash-extintores">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>flashextintores.com</span></div>
           <img class="thumb" src="/assets/img/sites/flash-extintores-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -331,7 +437,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/gng-fundacoes">
+      <a class="card" data-tec="elementor" data-papel="equipe" href="/projetos/sites/gng-fundacoes">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>gngfundacoes.com.br</span></div>
           <img class="thumb" src="/assets/img/sites/gng-fundacoes-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -345,7 +451,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/centrovet-itatiba">
+      <a class="card" data-tec="elementor" data-papel="liderei" href="/projetos/sites/centrovet-itatiba">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>centrovetitatiba.com.br</span></div>
           <img class="thumb" src="/assets/img/sites/centrovet-itatiba-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -359,7 +465,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/tintas-colormil">
+      <a class="card" data-tec="elementor" data-papel="liderei" href="/projetos/sites/tintas-colormil">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>lp.tintascolormil.com.br</span></div>
           <img class="thumb" src="/assets/img/sites/tintas-colormil-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -373,7 +479,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/colinas-santa-maria">
+      <a class="card" data-tec="elementor" data-papel="liderei" href="/projetos/sites/colinas-santa-maria">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>colinasdosantamariaamparo.com.br</span></div>
           <img class="thumb" src="/assets/img/sites/colinas-santa-maria-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -387,7 +493,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/cuscuz-gourmet">
+      <a class="card" data-tec="elementor" data-papel="eu" href="/projetos/sites/cuscuz-gourmet">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>projeto cuscuz gourmet</span></div>
           <img class="thumb" src="/assets/img/sites/cuscuz-gourmet-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -401,7 +507,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/michelle-penna">
+      <a class="card" data-tec="elementor" data-papel="eu" href="/projetos/sites/michelle-penna">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>michelle penna</span></div>
           <img class="thumb" src="/assets/img/sites/michelle-penna-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -415,7 +521,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/rs-autos">
+      <a class="card" data-tec="elementor" data-papel="eu" href="/projetos/sites/rs-autos">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>rs autos</span></div>
           <img class="thumb" src="/assets/img/sites/rs-autos-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -429,7 +535,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/jujue">
+      <a class="card" data-tec="elementor" data-papel="eu" href="/projetos/sites/jujue">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>projeto jujuê</span></div>
           <img class="thumb" src="/assets/img/sites/jujue-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -443,7 +549,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/dra-ludmilla-humig">
+      <a class="card" data-tec="elementor" data-papel="eu" href="/projetos/sites/dra-ludmilla-humig">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>veterinária ludmilla humig</span></div>
           <img class="thumb" src="/assets/img/sites/dra-ludmilla-humig-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -457,7 +563,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/dra-aline-carmo">
+      <a class="card" data-tec="elementor" data-papel="eu" href="/projetos/sites/dra-aline-carmo">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>doutora aline carmo</span></div>
           <img class="thumb" src="/assets/img/sites/dra-aline-carmo-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -471,7 +577,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/cleon-rodas">
+      <a class="card" data-tec="codigo" data-papel="eu" href="/projetos/sites/cleon-rodas">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>cleon rodas · landing page</span></div>
           <video src="/assets/video/sites/cleon-rodas.mp4" poster="/assets/img/sites/cleon-rodas-poster.webp" autoplay muted loop playsinline preload="metadata" width="960" height="522" aria-hidden="true"></video>
@@ -485,7 +591,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/susi-melo-psicologa">
+      <a class="card" data-tec="ia" data-papel="eu" href="/projetos/sites/susi-melo-psicologa">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>susi-melo-psicologa.vercel.app</span></div>
           <img class="thumb" src="/assets/img/sites/susi-melo-psicologa-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -499,7 +605,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/vetcare">
+      <a class="card" data-tec="elementor" data-papel="equipe" href="/projetos/sites/vetcare">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>vetcarehospitalveterinario.com.br</span></div>
           <img class="thumb" src="/assets/img/sites/vetcare-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -513,7 +619,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/engetermica">
+      <a class="card" data-tec="elementor" data-papel="equipe" href="/projetos/sites/engetermica">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>lp.engetermica.com.br</span></div>
           <img class="thumb" src="/assets/img/sites/engetermica-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -527,7 +633,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </a>
 
-      <a class="card" href="/projetos/sites/allpatinhas">
+      <a class="card" data-tec="codigo" data-papel="eu" href="/projetos/sites/allpatinhas">
         <div class="tela">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>allpatinhas.vercel.app</span></div>
           <img class="thumb" src="/assets/img/sites/allpatinhas-thumb.webp" alt="" width="960" height="522" loading="lazy" decoding="async">
@@ -577,6 +683,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+<section class="edu" id="formacao" aria-labelledby="edu-titulo">
+  <div class="wrap edu-in">
+    <div class="edu-head">
+      <p class="label">Formação em desenvolvimento</p>
+      <h2 id="edu-titulo">Base técnica para ir do layout ao código.</h2>
+      <p>Sou publicitária de formação, o que me ajuda no texto e no layout. A parte técnica veio de cursos longos de desenvolvimento web, e hoje uso IA para acelerar o código sem abrir mão de entender o que está sendo feito.</p>
+      <figure class="edu-foto"><img src="/assets/img/ana-certificado.webp" alt="Ana Menires segurando o certificado do bootcamp Geração Tech" width="960" height="1280" loading="lazy" decoding="async"><figcaption>Conclusão do bootcamp Geração Tech</figcaption></figure>
+    </div>
+    <div class="edu-lista">
+      <ol class="edu-cards">
+        <li><b>Desenvolvimento Full Stack</b><span>Digital College · curso presencial de 1 ano</span></li>
+        <li><b>Geração Tech</b><span>Bootcamp Full Stack · Governo do Ceará</span></li>
+        <li><b>Desenvolvimento Front-end</b><span>Dev em Dobro · curso online de 1 ano</span></li>
+        <li><b>Cibersegurança do Zero à Prática</b><span>Santander · DIO</span></li>
+        <li><b>Publicidade e Propaganda</b><span>Graduação · UNI7</span></li>
+      </ol>
+      <h3>Ferramentas que uso nos sites</h3>
+      <ul class="edu-tools"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Node.js</li><li>WordPress</li><li>Elementor</li><li>Tailwind CSS</li><li>Git e GitHub</li><li>Vercel</li><li>Supabase</li><li>Cloudflare</li><li>Claude Code</li><li>Desenvolvimento assistido por IA</li></ul>
+    </div>
+  </div>
+</section>
+
 <section class="cta">
   <div class="wrap">
     <p><b>Quer uma página assim para o seu negócio?</b><span>Eu monto a página, conecto ao WhatsApp e deixo tudo pronto para receber tráfego pago.</span></p>
@@ -584,5 +712,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+<script>
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.grid .card')), estado={tec:'todos',papel:'todos'};
+  var conta=document.querySelector('.f-conta b'), vazio=document.querySelector('.vazio');
+  document.querySelectorAll('[data-total]').forEach(function(e){e.textContent=cards.length;});
+  function aplicar(){
+    var n=0;
+    cards.forEach(function(c){var ok=(estado.tec==='todos'||c.dataset.tec===estado.tec)&&(estado.papel==='todos'||c.dataset.papel===estado.papel);c.hidden=!ok;if(ok)n++;});
+    conta.textContent=n; conta.parentNode.lastChild.textContent=n===1?' projeto':' projetos'; vazio.hidden=n>0;
+    document.querySelectorAll('.f-grupo').forEach(function(g){g.querySelectorAll('.f').forEach(function(b){var on=b.dataset.v===estado[g.dataset.grupo];b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});});
+  }
+  document.querySelectorAll('.f-grupo').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.f');if(!b)return;estado[g.dataset.grupo]=b.dataset.v;aplicar();});});
+  document.querySelector('.limpar').addEventListener('click',function(){estado={tec:'todos',papel:'todos'};aplicar();});
+})();
+</script>
 </body>
 </html>
