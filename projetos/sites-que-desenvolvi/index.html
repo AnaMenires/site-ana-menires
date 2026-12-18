@@ -221,11 +221,10 @@ html{scroll-behavior:smooth}
 .rolar{position:relative;overflow:hidden;aspect-ratio:960/522;background:var(--soft)}
 .rolar .thumb{position:absolute;inset:0;transition:opacity .5s ease}
 .rolar .rola{position:absolute;left:0;top:0;width:100%;height:auto;opacity:0;transition:opacity .5s ease;will-change:transform}
-.rolar.pronto .rola{opacity:1;animation:rolar var(--t,24s) ease-in-out infinite alternate}
+.rolar.pronto .rola{opacity:1;animation:rolar var(--t,90s) linear infinite alternate}
 .rolar.pronto .thumb{opacity:0}
 .rolar.parado .rola{animation-play-state:paused}
-.card:hover .rolar.pronto .rola{animation-duration:calc(var(--t,24s) / 2.5)}
-@keyframes rolar{0%,8%{transform:translateY(0)}92%,100%{transform:translateY(var(--d,0px))}}
+@keyframes rolar{0%,6%{transform:translateY(0)}94%,100%{transform:translateY(var(--d,0px))}}
 @media (prefers-reduced-motion: reduce){.rolar .rola{display:none}.rolar .thumb{opacity:1!important}}
 .cta-acoes{display:flex;flex-wrap:wrap;gap:10px}
 .btn-2{background:transparent;color:var(--accent);border:1px solid var(--accent)}
@@ -753,7 +752,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <script>
 (function(){
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
-  function medir(box,img){var d=img.getBoundingClientRect().height-box.getBoundingClientRect().height;if(d<=0)return;box.style.setProperty('--d',(-d)+'px');box.style.setProperty('--t',Math.max(12,Math.min(40,d/45))+'s');box.classList.add('pronto');}
+  function medir(box,img){var d=img.getBoundingClientRect().height-box.getBoundingClientRect().height;if(d<=0)return;box.style.setProperty('--d',(-d)+'px');box.style.setProperty('--t',Math.max(60,Math.min(240,d/14))+'s');box.classList.add('pronto');}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){var box=e.target,img=box.querySelector('.rola');
     if(e.isIntersecting){box.classList.remove('parado');if(!img.src){img.addEventListener('load',function(){medir(box,img);},{once:true});img.src=img.dataset.src;}}
     else box.classList.add('parado');});},{rootMargin:'200px 0px'});
