@@ -213,6 +213,17 @@ html{scroll-behavior:smooth}
 .edu-cards b{font-size:1.05rem;font-weight:600}
 .edu-cards span{font-size:.88rem;color:var(--hero-muted)}
 .edu h3{font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--hero-muted);margin:34px 0 14px}
+.edu-ferr{margin-top:22px}
+.edu-ferr summary{display:inline-flex;align-items:center;gap:10px;cursor:pointer;list-style:none;border:1px solid rgba(245,184,61,.6);background:rgba(245,184,61,.1);color:var(--hero-fg);border-radius:999px;padding:10px 20px;font-size:.9rem;font-weight:500;transition:background .15s ease}
+.edu-ferr summary::-webkit-details-marker{display:none}
+.edu-ferr summary:hover{background:rgba(245,184,61,.18)}
+.edu-ferr summary:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.edu-ferr summary svg{color:var(--amber);transition:transform .2s ease}
+.edu-ferr[open] summary svg{transform:rotate(180deg)}
+.edu-ferr .fe-abrir,.edu-ferr[open] .fe-fechar{display:none}
+.edu-ferr[open] .fe-abrir{display:inline}
+.edu-ferr .edu-tools{margin-top:18px}
+@media (prefers-reduced-motion: reduce){.edu-ferr summary svg{transition:none}}
 .edu-tools{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .edu-tools li{font-size:.8rem;padding:5px 12px;border:1px solid var(--hero-line);border-radius:999px}
 @media (max-width:900px){.edu-in{grid-template-columns:1fr;gap:44px}.edu{padding:56px 0}.edu-fig{max-width:none;margin-right:14px}}
@@ -733,8 +744,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li><b>Cibersegurança do Zero à Prática</b><span>Santander · DIO</span></li>
         <li><b>Publicidade e Propaganda</b><span>Graduação · UNI7</span></li>
       </ol>
-      <h3>Ferramentas que uso nos sites</h3>
-      <ul class="edu-tools"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Node.js</li><li>WordPress</li><li>Elementor</li><li>Tailwind CSS</li><li>Git e GitHub</li><li>Vercel</li><li>Supabase</li><li>Cloudflare</li><li>Claude Code</li><li>Desenvolvimento assistido por IA</li></ul>
+      <details class="edu-ferr">
+        <summary data-acao="abrir-ferramentas"><span class="fe-fechar">Ver ferramentas que uso nos sites</span><span class="fe-abrir">Ocultar ferramentas</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul class="edu-tools"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Node.js</li><li>WordPress</li><li>Elementor</li><li>Tailwind CSS</li><li>Git e GitHub</li><li>Vercel</li><li>Supabase</li><li>Cloudflare</li><li>Claude Code</li><li>Desenvolvimento assistido por IA</li></ul>
+      </details>
     </div>
   </div>
 </section>
