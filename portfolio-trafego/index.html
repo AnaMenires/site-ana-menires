@@ -281,6 +281,19 @@ tfoot th,tfoot td{font-weight:600;border-bottom:0;border-top:2px solid var(--acc
 .agencia-cta .btn-hero{background:var(--accent);color:#fff}
 .agencia-cta .btn-hero:hover{background:#3B1A5C}
 .hero-acoes .link-hero{color:var(--hero-fg);font-size:.95rem;text-underline-offset:4px}
+.resumo-tot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px 28px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 30px;margin-top:40px}
+.resumo-tot div,.plat-g4 div{display:flex;flex-direction:column;gap:2px}
+.resumo-tot .n,.plat-g4 .n{font-family:var(--body);font-weight:700;letter-spacing:-.02em;color:var(--accent);line-height:1.1;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}
+.resumo-tot .n{font-size:clamp(1.7rem,3vw,2.4rem)}
+.resumo-tot .t,.plat-g4 .t{font-size:.9rem;color:var(--muted)}
+.plat2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
+.plat{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px 26px;border-top:5px solid var(--accent)}
+.plat-m{border-top-color:var(--amber)}
+.plat .label{color:var(--accent);margin:0 0 14px}
+.plat-g4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px}
+.plat-g4 .n{font-size:1.6rem}
+@media (max-width:820px){.plat2{grid-template-columns:1fr}.resumo-tot{padding:18px 20px}}
+@media (max-width:420px){.plat-g4 .n{font-size:1.35rem}}
 .casos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
 .caso{display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
 .caso:hover{transform:translateY(-3px);box-shadow:0 22px 50px rgba(59,26,92,.16)}
@@ -399,14 +412,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2 id="cs-t">R$ 186,8 mil investidos geraram 3.131 consultas em 3 anos e 5 meses.</h2>
       <p>Google Ads e Meta Ads para uma clínica de tratamentos médicos: pesquisa no Google para quem já procura o especialista, e Meta para gerar cadastros, conversas e audiência. Em andamento (jul/2023 a nov/2026).</p>
     </div>
-    <div class="stats">
-      <div class="stat"><span class="n">R$ 186,8 mil</span><span class="t">investidos em mídia (Google R$ 158,6 mil e Meta R$ 28,2 mil)</span></div>
-      <div class="stat"><span class="n">3.131</span><span class="t">consultas no consultório (Google 2.636 e Meta 495)</span></div>
-      <div class="stat"><span class="n">909</span><span class="t">consultas em 2026, de janeiro a novembro</span></div>
-      <div class="stat"><span class="n">243</span><span class="t">tratamentos fechados em 2026, de janeiro a novembro</span></div>
-      <div class="stat"><span class="n">26,7%</span><span class="t">de taxa de fechamento em 2026 (tratamentos sobre consultas)</span></div>
-      <div class="stat"><span class="n">27,9%</span><span class="t">de fechamento no Google, contra 21,6% no Meta, em 2026</span></div>
+    <div class="resumo-tot">
+      <div><span class="n">R$ 186,8 mil</span><span class="t">investidos em mídia</span></div>
+      <div><span class="n">3.131</span><span class="t">consultas no total</span></div>
+      <div><span class="n">909</span><span class="t">consultas em 2026</span></div>
     </div>
+    <div class="plat2">
+      <div class="plat plat-g"><p class="label">Google Ads</p>
+        <div class="plat-g4">
+          <div><span class="n">R$ 158,6 mil</span><span class="t">investidos</span></div>
+          <div><span class="n">2.636</span><span class="t">consultas</span></div>
+          <div><span class="n">206</span><span class="t">tratamentos em 2026</span></div>
+          <div><span class="n">27,9%</span><span class="t">fechamento em 2026</span></div>
+        </div></div>
+      <div class="plat plat-m"><p class="label">Meta Ads</p>
+        <div class="plat-g4">
+          <div><span class="n">R$ 28,2 mil</span><span class="t">investidos</span></div>
+          <div><span class="n">495</span><span class="t">consultas</span></div>
+          <div><span class="n">37</span><span class="t">tratamentos em 2026</span></div>
+          <div><span class="n">21,6%</span><span class="t">fechamento em 2026</span></div>
+        </div></div>
+    </div>
+    <p class="nota">Em 2026 (janeiro a novembro), o fechamento geral foi de 26,7%: 243 tratamentos em 909 consultas.</p>
     <p class="nota">Consultas informadas pela clínica. Conversões do Google (13.622, a R$ 11,02 cada) e leads do Meta (6.767, a R$ 3,28 cada) somam o período até set/2026.</p>
 
     <h3 style="font-family:var(--display);font-size:1.5rem;margin:36px 0 6px">2026, mês a mês</h3>
