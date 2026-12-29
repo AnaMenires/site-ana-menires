@@ -159,6 +159,7 @@ html{scroll-behavior:smooth}
 .moldura:fullscreen .m-tela{height:auto;flex:1;min-height:0}
 .papel{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:12px;padding:18px 22px;margin:0 0 18px}
 .papel b{font-weight:600}
+.papel-fim{margin:32px 0 0}
 .escopo{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .escopo li{font-size:.78rem;padding:4px 10px;border-radius:999px;background:var(--soft)}
 @media (max-width:820px){.papel{grid-template-columns:1fr;gap:16px}}
@@ -212,7 +213,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a class="v-btn primario" href="https://lp.clinicapeng.com.br/" target="_blank" rel="noopener" data-acao="site-clinica-peng-no-ar">Ver o site no ar <span aria-hidden="true">↗</span></a>
       </div>
     </div>
-    <div class="papel">
+    <figure class="moldura" id="moldura">
+      <div class="m-bar" aria-hidden="true"><i></i><i></i><i></i><span>lp.clinicapeng.com.br</span></div>
+      <div class="m-tela" tabindex="0" aria-label="Página inteira da landing page da Clínica Peng. Role para ver.">
+        <img src="/assets/img/sites/clinica-peng-pagina.webp" alt="Landing page completa da Clínica Peng, do topo sobre alívio de dores crônicas até o rodapé com mapa e agendamento" width="1452" height="8000" decoding="async">
+      </div>
+    </figure>
+    <p class="viewer-nota">Registro da página em dezembro de 2026. Role dentro da moldura para ver a página inteira.</p>
+    <div class="papel papel-fim">
       <div>
         <p class="label">Meu papel</p>
         <p><b>Líder do projeto</b>, desenvolvido para um parceiro. Fui responsável pela página inteira: criação do layout, escrita dos textos e todo o desenvolvimento em WordPress com Elementor, da estruturação das seções à adaptação responsiva para computador, tablet e celular, até a página ir ao ar.</p>
@@ -222,13 +230,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <ul class="escopo"><li>Vídeo do médico</li><li>Tratamentos complementares</li><li>Indicações da acupuntura</li><li>Apresentação do médico</li><li>Avaliações do Google</li><li>Perguntas frequentes</li><li>Convênios</li><li>Localização e agendamento</li></ul>
       </div>
     </div>
-    <figure class="moldura" id="moldura">
-      <div class="m-bar" aria-hidden="true"><i></i><i></i><i></i><span>lp.clinicapeng.com.br</span></div>
-      <div class="m-tela" tabindex="0" aria-label="Página inteira da landing page da Clínica Peng. Role para ver.">
-        <img src="/assets/img/sites/clinica-peng-pagina.webp" alt="Landing page completa da Clínica Peng, do topo sobre alívio de dores crônicas até o rodapé com mapa e agendamento" width="1452" height="8000" decoding="async">
-      </div>
-    </figure>
-    <p class="viewer-nota">Registro da página em dezembro de 2026. Role dentro da moldura para ver a página inteira.</p>
   </div>
 </main>
 

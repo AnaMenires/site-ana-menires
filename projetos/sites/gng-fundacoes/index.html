@@ -159,6 +159,7 @@ html{scroll-behavior:smooth}
 .moldura:fullscreen .m-tela{height:auto;flex:1;min-height:0}
 .papel{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:12px;padding:18px 22px;margin:0 0 18px}
 .papel b{font-weight:600}
+.papel-fim{margin:32px 0 0}
 .escopo{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .escopo li{font-size:.78rem;padding:4px 10px;border-radius:999px;background:var(--soft)}
 @media (max-width:820px){.papel{grid-template-columns:1fr;gap:16px}}
@@ -212,7 +213,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a class="v-btn primario" href="https://gngfundacoes.com.br/" target="_blank" rel="noopener" data-acao="site-gng-no-ar">Ver o site no ar <span aria-hidden="true">↗</span></a>
       </div>
     </div>
-    <div class="papel">
+    <figure class="moldura" id="moldura">
+      <div class="m-bar" aria-hidden="true"><i></i><i></i><i></i><span>gngfundacoes.com.br</span></div>
+      <div class="m-tela" tabindex="0" aria-label="Página inteira do site da GNG Fundações. Role para ver.">
+        <img src="/assets/img/sites/gng-fundacoes-pagina.webp" alt="Página inicial completa do site da GNG Fundações, do topo com a chamada de engenharia de fundações até o rodapé com o pedido de cotação" width="1306" height="8000" decoding="async">
+      </div>
+    </figure>
+    <p class="viewer-nota">Registro da página inicial em dezembro de 2026. Role dentro da moldura para ver a página inteira.</p>
+    <div class="papel papel-fim">
       <div>
         <p class="label">Meu papel</p>
         <p><b>Desenvolvedora front-end do projeto</b>, em equipe com o profissional que liderou a entrega. Fui responsável pela implementação da maior parte das páginas em WordPress com Elementor: estruturação das seções e componentes, montagem do layout, adaptação responsiva para computador, tablet e celular e acabamento visual.</p>
@@ -222,13 +230,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <ul class="escopo"><li>Linha do tempo da empresa</li><li>Carrosséis de métodos e obras</li><li>Mapa de atuação por região</li><li>Depoimentos e certificações</li><li>Blog e perguntas frequentes</li><li>Formulário de cotação</li></ul>
       </div>
     </div>
-    <figure class="moldura" id="moldura">
-      <div class="m-bar" aria-hidden="true"><i></i><i></i><i></i><span>gngfundacoes.com.br</span></div>
-      <div class="m-tela" tabindex="0" aria-label="Página inteira do site da GNG Fundações. Role para ver.">
-        <img src="/assets/img/sites/gng-fundacoes-pagina.webp" alt="Página inicial completa do site da GNG Fundações, do topo com a chamada de engenharia de fundações até o rodapé com o pedido de cotação" width="1306" height="8000" decoding="async">
-      </div>
-    </figure>
-    <p class="viewer-nota">Registro da página inicial em dezembro de 2026. Role dentro da moldura para ver a página inteira.</p>
   </div>
 </main>
 

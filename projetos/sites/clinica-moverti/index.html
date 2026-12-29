@@ -159,6 +159,7 @@ html{scroll-behavior:smooth}
 .moldura:fullscreen .m-tela{height:auto;flex:1;min-height:0}
 .papel{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:12px;padding:18px 22px;margin:0 0 18px}
 .papel b{font-weight:600}
+.papel-fim{margin:32px 0 0}
 .escopo{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .escopo li{font-size:.78rem;padding:4px 10px;border-radius:999px;background:var(--soft)}
 @media (max-width:820px){.papel{grid-template-columns:1fr;gap:16px}}
@@ -212,7 +213,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a class="v-btn primario" href="https://clinicamoverti.com/" target="_blank" rel="noopener" data-acao="site-moverti-no-ar">Ver o site no ar <span aria-hidden="true">↗</span></a>
       </div>
     </div>
-    <div class="papel">
+    <figure class="moldura" id="moldura">
+      <div class="m-bar" aria-hidden="true"><i></i><i></i><i></i><span>clinicamoverti.com</span></div>
+      <div class="m-tela" tabindex="0" aria-label="Página inicial completa do site da Clínica Moverti. Role para ver.">
+        <img src="/assets/img/sites/clinica-moverti-pagina.webp" alt="Página inicial completa do site da Clínica Moverti, do topo sobre medicina, movimento e performance até o rodapé com contato" width="1506" height="8000" decoding="async">
+      </div>
+    </figure>
+    <p class="viewer-nota">Registro da página em dezembro de 2026. Role dentro da moldura para ver a página inteira.</p>
+    <div class="papel papel-fim">
       <div>
         <p class="label">Meu papel</p>
         <p><b>Líder do projeto</b>, desenvolvido para um parceiro. Fui responsável pelo site inteiro: criação do layout, escrita dos textos e todo o desenvolvimento em WordPress com Elementor, da estruturação das seções à adaptação responsiva para computador, tablet e celular, até o site ir ao ar.</p>
@@ -222,13 +230,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <ul class="escopo"><li>Sobre a clínica</li><li>Serviços com página própria</li><li>Laboratório do movimento</li><li>Galeria da estrutura</li><li>Abordagem da clínica</li><li>Avaliações do Google</li><li>Localização</li><li>Blog</li><li>Agendamento pelo WhatsApp</li></ul>
       </div>
     </div>
-    <figure class="moldura" id="moldura">
-      <div class="m-bar" aria-hidden="true"><i></i><i></i><i></i><span>clinicamoverti.com</span></div>
-      <div class="m-tela" tabindex="0" aria-label="Página inicial completa do site da Clínica Moverti. Role para ver.">
-        <img src="/assets/img/sites/clinica-moverti-pagina.webp" alt="Página inicial completa do site da Clínica Moverti, do topo sobre medicina, movimento e performance até o rodapé com contato" width="1506" height="8000" decoding="async">
-      </div>
-    </figure>
-    <p class="viewer-nota">Registro da página em dezembro de 2026. Role dentro da moldura para ver a página inteira.</p>
   </div>
 </main>
 
