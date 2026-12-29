@@ -29,7 +29,7 @@
       ]
     },
     {
-      "source": "/projetos/dashboards/dash-painel-dos-clientes/(.*)",
+      "source": "/desenvolvimento/cases/central-de-clientes/demo/(.*)",
       "headers": [
         {
           "key": "Content-Security-Policy",
@@ -38,11 +38,23 @@
         {
           "key": "X-Frame-Options",
           "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
         }
       ]
     },
     {
-      "source": "/projetos/dashboards/dash-painel-dos-clientes",
+      "source": "/desenvolvimento/cases/central-de-clientes/demo",
       "headers": [
         {
           "key": "Content-Security-Policy",
@@ -51,6 +63,18 @@
         {
           "key": "X-Frame-Options",
           "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
         }
       ]
     },
@@ -65,6 +89,21 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/trafego/empresas-de-reboque",
+      "destination": "/trafego/reboque",
+      "permanent": true
+    },
+    {
+      "source": "/trafego/empresas-de-extintores",
+      "destination": "/trafego/extintores",
+      "permanent": true
+    },
+    {
+      "source": "/projetos/dashboards/dash-painel-dos-clientes",
+      "destination": "/desenvolvimento/cases/central-de-clientes/demo",
+      "permanent": true
+    },
     {
       "source": "/portfolio-trafego",
       "destination": "/trafego/cases",
