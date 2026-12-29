@@ -365,7 +365,7 @@ details.mes>.chart,details.mes .charts{margin-top:18px}
 @media (min-width:901px){
   .sec.case.com-faixa{display:grid;grid-template-columns:clamp(290px,27vw,390px) minmax(0,1fr);padding:0}
   .sec.case.com-faixa.dir{grid-template-columns:minmax(0,1fr) clamp(290px,27vw,390px)}
-  .com-faixa.dir .faixa{grid-column:2;grid-row:1;text-align:right}
+  .com-faixa.dir .faixa{grid-column:2;grid-row:1}
   .com-faixa.dir>.wrap{grid-column:1;grid-row:1}
   .com-faixa>.wrap{width:100%;max-width:960px;padding:56px clamp(28px,4vw,62px)}
   .faixa{padding:56px clamp(26px,3vw,46px)}
@@ -391,6 +391,36 @@ details.mes>.chart,details.mes .charts{margin-top:18px}
   .fx-k{display:flex;align-items:center;gap:14px;background:var(--surface);color:var(--muted);border-radius:14px;padding:12px 16px;margin-top:16px}
   .fx-k b{font-size:1.75rem;color:var(--accent)}
   .fx-k span{font-size:.75rem}
+}
+/* Cases compactos no computador: o detalhe só ocupa espaço quando aberto */
+@media (min-width:901px){
+  .com-faixa>.wrap{max-width:1080px;padding:32px clamp(24px,3vw,44px)}
+  .faixa{padding:32px clamp(24px,2.6vw,42px)}
+  .fx-in{top:24px;min-height:0}
+  .fx-seg{font-size:clamp(2.4rem,3.8vw,3.6rem);margin-top:10px}
+  .fx-k{margin-top:0;padding-top:28px}
+  .fx-k b{font-size:clamp(2.2rem,3.2vw,3rem)}
+  .com-faixa .case-top h2{font-size:clamp(1.5rem,2.2vw,1.9rem);margin:0 0 8px}
+  .com-faixa .sec-head{max-width:none}
+  .com-faixa .sec-head p{font-size:.9rem}
+  .com-faixa .case-top{display:block}
+  .com-faixa .stats{margin-top:18px;gap:10px}
+  .com-faixa .stats>.stat{flex:1 1 0;min-width:136px;padding:13px 14px;gap:2px}
+  .com-faixa .stat .n{font-size:1.35rem}
+  .com-faixa .stat .t{font-size:.76rem;line-height:1.4}
+  .com-faixa .plat2{gap:10px;margin-top:10px}
+  .com-faixa .plat{padding:12px 18px}
+  .com-faixa .plat .label{margin-bottom:6px}
+  .com-faixa .plat-g4{grid-template-columns:repeat(4,auto);justify-content:space-between;gap:8px 12px}
+  .com-faixa .plat-g4 .n{font-size:1.15rem}
+  .com-faixa .plat-g4 .t{font-size:.72rem;line-height:1.35}
+  .com-faixa .caixas{gap:10px;margin-top:10px}
+  .com-faixa .caixa{padding:12px 16px}
+  .com-faixa .caixa h4{margin-bottom:2px;font-size:.82rem}
+  .com-faixa .caixa p{font-size:.8rem;line-height:1.5}
+  .com-faixa .nota{margin-top:10px;font-size:.73rem;line-height:1.5}
+  .com-faixa details.mes{margin-top:12px;padding:0 16px}
+  .com-faixa details.mes summary{padding:9px 0;font-size:.85rem}
 }
 </style>
 <script src="/assets/js/analytics.js"></script>
