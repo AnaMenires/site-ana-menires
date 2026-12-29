@@ -362,65 +362,51 @@ details.mes>.chart,details.mes .charts{margin-top:18px}
 .fx-seg{margin:6px 0 0;font-family:var(--display);font-weight:600;line-height:1;overflow-wrap:anywhere}
 .fx-sub{margin:10px 0 0;font-size:.85rem;color:var(--hero-muted)}
 .fx-k{margin:0}.fx-k b{display:block;line-height:1.1;letter-spacing:-.02em;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}.fx-k span{display:block;font-size:.85rem;line-height:1.45}
-@media (min-width:901px){
-  .sec.case.com-faixa{display:grid;grid-template-columns:clamp(290px,27vw,390px) minmax(0,1fr);padding:0}
-  .sec.case.com-faixa.dir{grid-template-columns:minmax(0,1fr) clamp(290px,27vw,390px)}
-  .com-faixa.dir .faixa{grid-column:2;grid-row:1}
-  .com-faixa.dir>.wrap{grid-column:1;grid-row:1}
-  .com-faixa>.wrap{width:100%;max-width:960px;padding:56px clamp(28px,4vw,62px)}
-  .faixa{padding:56px clamp(26px,3vw,46px)}
-  .com-faixa .stats{display:flex;flex-wrap:wrap}
-  .com-faixa .stats>.stat{flex:1 1 calc(33.333% - 14px);min-width:170px}
-  .fx-in{position:sticky;top:40px;display:flex;flex-direction:column;min-height:min(440px,calc(100vh - 80px))}
-  .fx-n{display:none}
-  .fx-seg{font-size:clamp(2.8rem,4.6vw,4.4rem);margin-top:14px;overflow-wrap:normal}
-  .com-faixa[id="case-extintores"] .fx-seg{font-size:clamp(2.2rem,3.4vw,3.3rem)}
-  .fx-k{margin-top:auto;padding-top:40px}
-  .fx-k b{font-size:clamp(2.4rem,3.8vw,3.4rem);color:var(--amber)}
-  .fx-k span{color:var(--hero-muted);margin-top:4px}
-}
 @media (max-width:900px){
   .sec.case.com-faixa{padding:24px 0 44px}
   .faixa{margin:0 16px 26px;border-radius:22px;padding:22px}
   .fx-in{position:relative}
   .fx-c{display:none}
   .com-faixa .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
-  .com-faixa .stats .stat:last-child:nth-child(odd){grid-column:1/-1}
+  .com-faixa .stats .stat.larga{grid-column:1/-1}
   .fx-n{position:absolute;right:0;top:-8px;font-family:var(--display);font-size:1.9rem;color:var(--hero-muted);font-variant-numeric:lining-nums}
   .fx-seg{font-size:2.5rem}
   .fx-k{display:flex;align-items:center;gap:14px;background:var(--surface);color:var(--muted);border-radius:14px;padding:12px 16px;margin-top:16px}
   .fx-k b{font-size:1.75rem;color:var(--accent)}
   .fx-k span{font-size:.75rem}
 }
-/* Cases compactos no computador: o detalhe só ocupa espaço quando aberto */
+/* Computador: número grande e nome do segmento no lugar da faixa lateral */
+.seg-cab{display:none}
+@media (max-width:900px){.stat.so-desk{display:none}}
 @media (min-width:901px){
-  .com-faixa>.wrap{max-width:1080px;padding:32px clamp(24px,3vw,44px)}
-  .faixa{padding:32px clamp(24px,2.6vw,42px)}
-  .fx-in{top:24px;min-height:0}
-  .fx-seg{font-size:clamp(2.4rem,3.8vw,3.6rem);margin-top:10px}
-  .fx-k{margin-top:0;padding-top:28px}
-  .fx-k b{font-size:clamp(2.2rem,3.2vw,3rem)}
-  .com-faixa .case-top h2{font-size:clamp(1.5rem,2.2vw,1.9rem);margin:0 0 8px}
-  .com-faixa .sec-head{max-width:none}
-  .com-faixa .sec-head p{font-size:.9rem}
-  .com-faixa .case-top{display:block}
-  .com-faixa .stats{margin-top:18px;gap:10px}
-  .com-faixa .stats>.stat{flex:1 1 0;min-width:136px;padding:13px 14px;gap:2px}
-  .com-faixa .stat .n{font-size:1.35rem}
-  .com-faixa .stat .t{font-size:.76rem;line-height:1.4}
-  .com-faixa .plat2{gap:10px;margin-top:10px}
-  .com-faixa .plat{padding:12px 18px}
-  .com-faixa .plat .label{margin-bottom:6px}
-  .com-faixa .plat-g4{grid-template-columns:repeat(4,auto);justify-content:space-between;gap:8px 12px}
-  .com-faixa .plat-g4 .n{font-size:1.15rem}
-  .com-faixa .plat-g4 .t{font-size:.72rem;line-height:1.35}
-  .com-faixa .caixas{gap:10px;margin-top:10px}
-  .com-faixa .caixa{padding:12px 16px}
-  .com-faixa .caixa h4{margin-bottom:2px;font-size:.82rem}
-  .com-faixa .caixa p{font-size:.8rem;line-height:1.5}
-  .com-faixa .nota{margin-top:10px;font-size:.73rem;line-height:1.5}
-  .com-faixa details.mes{margin-top:12px;padding:0 16px}
-  .com-faixa details.mes summary{padding:9px 0;font-size:.85rem}
+.faixa{display:none}
+.sec.case.com-faixa{padding:44px 0}
+.com-faixa .case-top{display:block}
+.com-faixa .sec-head{max-width:none}
+.com-faixa .seg-cab{display:flex;align-items:flex-end;gap:22px;margin-bottom:22px}
+.com-faixa .seg-num{font-family:var(--display);font-size:6rem;line-height:.75;color:var(--ring);font-variant-numeric:lining-nums}
+.com-faixa .seg-cab .seg-nome{margin:0;font-family:var(--display);font-weight:600;font-size:clamp(2rem,4vw,3rem);line-height:1.05;color:var(--accent)}
+.com-faixa .seg-nome::after{content:"";display:block;width:64px;height:4px;margin:8px 0 6px;background:var(--amber)}
+.com-faixa .seg-cab .seg-sub{font-size:.85rem}
+.com-faixa .case-top h2{font-size:clamp(1.5rem,2.6vw,2rem);margin:0 0 8px}
+.com-faixa .stats{display:flex;flex-wrap:wrap;margin-top:20px;gap:12px}
+.com-faixa .stats>.stat{flex:1 1 0;min-width:150px;padding:15px 16px;gap:2px}
+.com-faixa .stat .n{font-size:1.5rem}
+.com-faixa .stat .t{font-size:.8rem;line-height:1.4}
+.com-faixa .plat2{gap:12px;margin-top:12px}
+.com-faixa .plat{padding:14px 20px}
+.com-faixa .plat .label{margin-bottom:6px}
+.com-faixa .plat-g4{grid-template-columns:repeat(4,auto);justify-content:space-between;gap:8px 12px}
+.com-faixa .plat-g4 .n{font-size:1.25rem}
+.com-faixa .plat-g4 .t{font-size:.75rem}
+.com-faixa .caixas{gap:12px;margin-top:12px}
+.com-faixa .caixa{padding:14px 18px}
+.com-faixa .caixa h4{margin-bottom:3px;font-size:.85rem}
+.com-faixa .caixa p{font-size:.83rem;line-height:1.5}
+.com-faixa .nota{margin-top:12px;font-size:.76rem;line-height:1.55}
+.com-faixa details.mes{margin-top:14px}
+.com-faixa details.mes summary{padding:10px 0}
+.com-faixa .seg-cab .seg-sub{margin:0;color:var(--muted)}
 }
 </style>
 <script src="/assets/js/analytics.js"></script>
@@ -524,10 +510,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="fx-k"><b>3.131</b><span>consultas no total</span></p>
   </div></div>
   <div class="wrap">
+    <div class="seg-cab"><span class="seg-num" aria-hidden="true">01</span><div><p class="seg-nome">Saúde</p><p class="seg-sub">Clínica de saúde · Google Ads e Meta Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="cs-t">R$ 186,8 mil investidos geraram 3.131 consultas em 3 anos e 5 meses.</h2>
       <p>Clínica de tratamentos médicos. Em andamento (jul/2023 a nov/2026).</p></div></div>
     <div class="stats">
       <div class="stat"><span class="n">R$ 186,8 mil</span><span class="t">investidos em mídia</span></div>
+      <div class="stat so-desk"><span class="n">3.131</span><span class="t">consultas no total</span></div>
       <div class="stat"><span class="n">909</span><span class="t">consultas em 2026</span></div>
     </div>
     <div class="plat2">
@@ -608,14 +596,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="fx-k"><b>R$ 1,9 mi</b><span>de lucro bruto em 7 vendas</span></p>
   </div></div>
   <div class="wrap">
+    <div class="seg-cab"><span class="seg-num" aria-hidden="true">02</span><div><p class="seg-nome">Indústria</p><p class="seg-sub">Máquinas industriais · Meta Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="cd-t">Anúncios digitais: 7 vendas e R$ 1,9 milhão de lucro bruto num cliente de máquinas.</h2>
       <p>Cliente do setor de máquinas industriais (o nome é mantido em sigilo). Resultado dos anúncios digitais em 2026.</p></div></div>
     <div class="stats">
       <div class="stat"><span class="n">7 vendas</span><span class="t">diretamente relacionadas aos anúncios digitais</span></div>
+      <div class="stat so-desk"><span class="n">R$ 1,9 mi</span><span class="t">de lucro bruto nessas 7 vendas</span></div>
       <div class="stat"><span class="n">R$ 15,3 mil</span><span class="t">investidos no Meta Ads em 2026 (1º/jan a 28/dez)</span></div>
       <div class="stat"><span class="n">1.208</span><span class="t">conversões: 706 leads e 502 conversas iniciadas por mensagem</span></div>
       <div class="stat"><span class="n">R$ 12,65</span><span class="t">custo médio por conversão</span></div>
-      <div class="stat"><span class="n">11.792</span><span class="t">cliques, a R$ 1,30 em média, com CTR de 1,43%</span></div>
+      <div class="stat larga"><span class="n">11.792</span><span class="t">cliques, a R$ 1,30 em média, com CTR de 1,43%</span></div>
     </div>
     <div class="caixas"><div class="caixa"><h4>Estratégia</h4><p>Anúncios no Meta Ads para gerar leads e conversas iniciadas por mensagem.</p></div><div class="caixa"><h4>Resultado</h4><p>7 vendas diretamente relacionadas aos anúncios digitais, com R$ 1,9 milhão de lucro bruto.</p></div></div>
     <p class="nota">As vendas e o lucro bruto são do balanço de marketing do cliente (fevereiro a novembro de 2026) e consideram apenas as vendas ligadas aos anúncios digitais. Os anúncios rodaram só no Meta Ads: não houve entrega no Google Ads em 2026 nesta conta.</p>
@@ -655,14 +645,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="fx-k"><b>R$ 4,36</b><span>vendidos por R$ 1 investido em Google + Meta (2025: R$ 3,62)</span></p>
   </div></div>
   <div class="wrap">
+    <div class="seg-cab"><span class="seg-num" aria-hidden="true">03</span><div><p class="seg-nome">E-commerce</p><p class="seg-sub">Loja de eletrônica · Google Ads e Meta Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="case-eletronica-t">R$ 302 mil em vendas vindas de anúncios, com R$ 69 mil investidos.</h2>
       <p>Só as vendas que vieram do tráfego pago (Google pago e Meta), de 1º de janeiro a 27 de dezembro de 2026, contra o mesmo período de 2025. Dados do Google Analytics 4.</p></div></div>
     <div class="stats">
       <div class="stat"><span class="n">R$ 301.648</span><span class="t">em vendas do tráfego pago (2025: R$ 192.048, +57,1%)</span></div>
       <div class="stat"><span class="n">1.783</span><span class="t">pedidos do tráfego pago (2025: 1.334, +33,7%)</span></div>
+      <div class="stat so-desk"><span class="n">R$ 4,36</span><span class="t">vendidos por R$ 1 investido em Google + Meta (2025: R$ 3,62)</span></div>
       <div class="stat"><span class="n">R$ 25,73</span><span class="t">de custo por venda no Google (2025: R$ 39,32, −34,6%)</span></div>
       <div class="stat"><span class="n">R$ 169</span><span class="t">de ticket médio do tráfego pago (2025: R$ 144)</span></div>
-      <div class="stat"><span class="n">−6,3%</span><span class="t">de verba no Google, com +43,3% de vendas na plataforma</span></div>
+      <div class="stat larga"><span class="n">−6,3%</span><span class="t">de verba no Google, com +43,3% de vendas na plataforma</span></div>
     </div>
     <div class="caixas"><div class="caixa"><h4>Estratégia</h4><p>No Google, verba concentrada em Pesquisa, Shopping e Performance Max (3 campanhas em 2026, contra 6 em 2025). No Meta, verba quatro vezes maior.</p></div><div class="caixa"><h4>Resultado</h4><p>R$ 4,36 vendidos por R$ 1 investido em Google + Meta, contra R$ 3,62 em 2025.</p></div></div>
     <p class="nota">Vendas do tráfego pago = origem "Google pago" mais "Meta" no GA4 (Google: 1.739 pedidos e R$ 295.327; Meta: 44 pedidos e R$ 6.321). Vendas orgânicas, diretas e de outras origens não entram. A loja física também não. O investimento é só de mídia, sem honorários. Dados lidos em 28/12/2026; os últimos dias ainda podem receber conversões.</p>
@@ -741,11 +733,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="fx-k"><b>4,8x</b><span>de retorno sobre o investimento</span></p>
   </div></div>
   <div class="wrap">
+    <div class="seg-cab"><span class="seg-num" aria-hidden="true">04</span><div><p class="seg-nome">E-commerce</p><p class="seg-sub">Loja de miniaturas · Google Ads e Meta Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="case-miniaturas-t">R$ 238 mil em vendas vindas de anúncios, com R$ 49,7 mil investidos.</h2>
       <p>Loja virtual de miniaturas, de agosto de 2025 a 27 de dezembro de 2026. Só as vendas atribuídas aos anúncios pagos.</p></div></div>
     <div class="stats auto">
       <div class="stat"><span class="n">R$ 238 mil</span><span class="t">em vendas atribuídas aos anúncios</span></div>
       <div class="stat"><span class="n">R$ 49,7 mil</span><span class="t">investidos em Google e Meta</span></div>
+      <div class="stat so-desk"><span class="n">4,8x</span><span class="t">de retorno sobre o investimento</span></div>
     </div>
     <p class="nota">Vendas registradas pelo Google Analytics 4 (não é o faturamento contábil) e atribuídas a anúncios pagos; vendas de outras origens não entram. Investimento do Google Ads e da Meta, sem impostos adicionais. Dezembro de 2026 até o dia 27.</p>
   </div>
@@ -759,14 +753,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="fx-k"><b>20</b><span>consultas no mês, contra a meta de 3 por mês</span></p>
   </div></div>
   <div class="wrap">
+    <div class="seg-cab"><span class="seg-num" aria-hidden="true">05</span><div><p class="seg-nome">Saúde</p><p class="seg-sub">Psiquiatria · Google Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="case-psiquiatria-t">20 consultas em um mês, com meta de 3.</h2>
       <p>Campanha para um consultório de psiquiatria (cliente em sigilo), em outubro de 2026.</p></div></div>
     <div class="stats">
+      <div class="stat so-desk"><span class="n">20</span><span class="t">consultas no mês, contra a meta de 3 por mês</span></div>
       <div class="stat"><span class="n">R$ 1.304,46</span><span class="t">investidos, 87% da verba de R$ 1.500</span></div>
       <div class="stat"><span class="n">38</span><span class="t">conversões, a R$ 34,33 cada</span></div>
       <div class="stat"><span class="n">9,77%</span><span class="t">taxa de conversão</span></div>
       <div class="stat"><span class="n">389</span><span class="t">cliques, a R$ 3,35 em média, com CTR de 4,87%</span></div>
-      <div class="stat"><span class="n">7.994</span><span class="t">impressões</span></div>
+      <div class="stat larga"><span class="n">7.994</span><span class="t">impressões</span></div>
     </div>
     <p class="nota">Período: 1º a 31 de outubro de 2026, Google Ads. Número de consultas informado pela equipe do consultório. Conversão é o contato registrado pelo Google Ads; consulta é o que foi de fato agendada.</p>
   </div>
@@ -780,11 +776,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="fx-k"><b>R$ 7,47</b><span>custo médio por conversa, só com o gasto dos anúncios de mensagem</span></p>
   </div></div>
   <div class="wrap">
+    <div class="seg-cab"><span class="seg-num" aria-hidden="true">06</span><div><p class="seg-nome">Estética</p><p class="seg-sub">Estética facial · Meta Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="case-estetica-t">Uma clínica de estética facial, anúncios no Instagram.</h2>
       <p>Os números abaixo cobrem o período inteiro, sem escolher o melhor trecho.</p></div></div>
 <div class="stats tres">
       <div class="stat"><span class="n">R$ 25.224,14</span><span class="t">investidos em anúncios (<span class="num">R$ 17.425,26</span> em mensagens e <span class="num">R$ 7.798,88</span> em visitas ao perfil)</span></div>
       <div class="stat"><span class="n">2.332</span><span class="t">conversas iniciadas no direct do Instagram</span></div>
+      <div class="stat so-desk"><span class="n">R$ 7,47</span><span class="t">custo médio por conversa, só com o gasto dos anúncios de mensagem</span></div>
     </div>
 
     <h3 class="sub-h">Audiência que os anúncios também construíram</h3>
@@ -794,7 +792,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="stat"><span class="n">66.754</span><span class="t">visitas ao perfil</span></div>
       <div class="stat"><span class="n">1.163</span><span class="t">compartilhamentos</span></div>
       <div class="stat"><span class="n">749</span><span class="t">conteúdos salvos</span></div>
-      <div class="stat"><span class="n">308</span><span class="t">comentários</span></div>
+      <div class="stat larga"><span class="n">308</span><span class="t">comentários</span></div>
     </div>
 
     <p class="nota"><b>Período:</b> do fim de 2025 até o momento. As campanhas seguem rodando, então os números mudam; estes são os do levantamento deste case. <b>Fonte:</b> Meta Ads (Instagram), campanhas de mensagem e de visitas ao perfil. Campanhas com outro objetivo, que não eram para atrair pacientes, ficaram de fora.</p>
@@ -813,14 +811,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="fx-k"><b>R$ 8,73</b><span>custo médio por contato</span></p>
   </div></div>
   <div class="wrap">
+    <div class="seg-cab"><span class="seg-num" aria-hidden="true">07</span><div><p class="seg-nome">Serviços especializados</p><p class="seg-sub">Extintores · Google Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="case-extintores-t">Uma empresa de extintores, uma campanha de pesquisa, <span class="num">12</span> meses no ar.</h2>
       <p>Cliente de uma cidade de grande porte, que depende de quem procura extintor no Google e escolhe quem aparece. O objetivo da campanha sempre foi um só: fazer essa pessoa entrar em contato.</p></div></div>
 <div class="stats">
       <div class="stat"><span class="n">R$ 9,9 mil</span><span class="t">investidos no Google Ads</span></div>
       <div class="stat"><span class="n">1.139</span><span class="t">contatos recebidos</span></div>
+      <div class="stat so-desk"><span class="n">R$ 8,73</span><span class="t">custo médio por contato</span></div>
       <div class="stat"><span class="n">32%</span><span class="t">dos cliques viram contato</span></div>
       <div class="stat"><span class="n">95</span><span class="t">contatos por mês, em média</span></div>
-      <div class="stat"><span class="n">12 meses</span><span class="t">com a gente</span></div>
+      <div class="stat larga"><span class="n">12 meses</span><span class="t">com a gente</span></div>
     </div>
     <div class="caixas"><div class="caixa"><h4>Estratégia</h4><p>Campanha de pesquisa para fazer quem procura extintor no Google entrar em contato.</p></div><div class="caixa"><h4>Resultado</h4><p>Em 9 dos 12 meses o custo por contato ficou abaixo de R$ 9.</p></div></div>
     <p class="nota">Período: nov/2025 a out/2026, até o último mês fechado. Dados da campanha de Pesquisa no Google Ads, com 3.559 cliques no total. Contato é a conversão de contato registrada pelo Google Ads a partir do site. <b>Contato não é venda</b>: é alguém que procurou a empresa. Contatos por mês arredondados para o número inteiro.</p>
@@ -869,14 +869,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="fx-k"><b>R$ 10,43</b><span>custo médio por contato</span></p>
   </div></div>
   <div class="wrap">
+    <div class="seg-cab"><span class="seg-num" aria-hidden="true">08</span><div><p class="seg-nome">Serviços locais</p><p class="seg-sub">Reboque 24h · Google Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="case-reboque-t">Uma empresa de reboque <span class="num">24</span> horas, uma campanha de pesquisa, mais de <span class="num">3</span> anos no ar.</h2>
       <p>Cliente de uma cidade de grande porte, que vive de atender pedido de socorro na rua. O objetivo da campanha sempre foi um só: fazer o cliente ligar ou chamar.</p></div></div>
 <div class="stats">
   <div class="stat"><span class="n">R$ 16,6 mil</span><span class="t">investidos no Google Ads</span></div>
   <div class="stat"><span class="n">1.590</span><span class="t">contatos recebidos</span></div>
+      <div class="stat so-desk"><span class="n">R$ 10,43</span><span class="t">custo médio por contato</span></div>
   <div class="stat"><span class="n">39%</span><span class="t">dos cliques viram contato</span></div>
   <div class="stat"><span class="n">42 meses</span><span class="t">com a gente (3 anos e 6 meses), e o cliente segue ativo</span></div>
-  <div class="stat"><span class="n">477</span><span class="t">serviços fechados vindos dos anúncios (estimativa)</span></div>
+  <div class="stat larga"><span class="n">477</span><span class="t">serviços fechados vindos dos anúncios (estimativa)</span></div>
 </div>
     <div class="caixas"><div class="caixa"><h4>Estratégia</h4><p>Campanha de pesquisa com um só objetivo: fazer o cliente ligar ou chamar.</p></div><div class="caixa"><h4>Resultado</h4><p>Em 34 dos 43 meses com dados o custo por contato ficou em até R$ 12.</p></div></div>
     <p class="nota">Período: abr/2023 a out/2026. Dados da campanha de Pesquisa no Google Ads, com 4.046 cliques no total. Os contatos são ligações e mensagens no WhatsApp registradas pelo Google Ads. Os <b>477 serviços fechados são uma estimativa</b>: o cálculo considera que 30% dos contatos viram serviço, um valor intermediário, sem otimismo nem pessimismo.</p>
