@@ -11,14 +11,18 @@
     <loc>https://anamenires.com.br/projetos/dashboards/dash-cliente-google</loc>
   </url>
   <url>
-    <loc>https://anamenires.com.br/projetos/sites</loc>
+    <loc>https://anamenires.com.br/sites/cases</loc>
   </url>
   <url>
     <loc>https://anamenires.com.br/projetos</loc>
   </url>
   <url>
-    <loc>https://anamenires.com.br/portfolio-trafego</loc>
+    <loc>https://anamenires.com.br/trafego/cases</loc>
     <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://anamenires.com.br/trafego/clinica-medica</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://anamenires.com.br/trafego/empresas-de-reboque</loc>
@@ -29,7 +33,7 @@
     <lastmod>2026-11-18</lastmod>
   </url>
   <url>
-    <loc>https://anamenires.com.br/trafego/clinicas-de-estetica-facial</loc>
+    <loc>https://anamenires.com.br/trafego/estetica-facial</loc>
     <lastmod>2026-11-18</lastmod>
   </url>
   <url>

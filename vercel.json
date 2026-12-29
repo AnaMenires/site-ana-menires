@@ -66,6 +66,21 @@
   ],
   "redirects": [
     {
+      "source": "/portfolio-trafego",
+      "destination": "/trafego/cases",
+      "permanent": true
+    },
+    {
+      "source": "/projetos/sites",
+      "destination": "/sites/cases",
+      "permanent": true
+    },
+    {
+      "source": "/trafego/clinicas-de-estetica-facial",
+      "destination": "/trafego/estetica-facial",
+      "permanent": true
+    },
+    {
       "source": "/projetos/dashboards/:dash/index",
       "destination": "/projetos/dashboards/:dash",
       "permanent": true
