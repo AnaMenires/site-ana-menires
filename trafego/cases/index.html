@@ -408,6 +408,17 @@ details.mes>.chart,details.mes .charts{margin-top:18px}
 .com-faixa details.mes summary{padding:10px 0}
 .com-faixa .seg-cab .seg-sub{margin:0;color:var(--muted)}
 }
+
+/* Destaque do case no computador: investimento e resultado */
+.dq{display:none}
+@media (min-width:901px){
+.dq{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:22px;padding:20px clamp(24px,3vw,40px);background:var(--hero);color:var(--hero-fg);border-radius:18px}
+.dq-it{display:flex;flex-direction:column;gap:2px}
+.dq b{font-weight:600;font-size:clamp(1.8rem,2.9vw,2.6rem);line-height:1.15;white-space:nowrap;font-variant-numeric:lining-nums}
+.dq span{font-size:.9rem;line-height:1.4;color:var(--hero-muted)}
+.dq i{font-style:normal;font-size:2.2rem;color:var(--amber)}
+.dq .dq-it:last-child b{color:var(--amber);font-size:clamp(2.2rem,3.8vw,3.4rem)}
+}
 </style>
 <script src="/assets/js/analytics.js"></script>
 </head>
@@ -513,6 +524,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="seg-cab"><span class="seg-num" aria-hidden="true">01</span><div><p class="seg-nome">Saúde</p><p class="seg-sub">Clínica de saúde · Google Ads e Meta Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="cs-t">R$ 186,8 mil investidos geraram 3.131 consultas em 3 anos e 5 meses.</h2>
       <p>Clínica de tratamentos médicos. Em andamento (jul/2023 a nov/2026).</p></div></div>
+    <div class="dq"><div class="dq-it"><b>R$ 186,8 mil</b><span>investidos em mídia</span></div><i aria-hidden="true">→</i><div class="dq-it"><b>3.131</b><span>consultas no total</span></div></div>
     <div class="stats">
       <div class="stat"><span class="n">R$ 186,8 mil</span><span class="t">investidos em mídia</span></div>
       <div class="stat so-desk"><span class="n">3.131</span><span class="t">consultas no total</span></div>
@@ -599,6 +611,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="seg-cab"><span class="seg-num" aria-hidden="true">02</span><div><p class="seg-nome">Indústria</p><p class="seg-sub">Máquinas industriais · Meta Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="cd-t">Anúncios digitais: 7 vendas e R$ 1,9 milhão de lucro bruto num cliente de máquinas.</h2>
       <p>Cliente do setor de máquinas industriais (o nome é mantido em sigilo). Resultado dos anúncios digitais em 2026.</p></div></div>
+    <div class="dq"><div class="dq-it"><b>R$ 15,3 mil</b><span>investidos no Meta Ads em 2026</span></div><i aria-hidden="true">→</i><div class="dq-it"><b>7 vendas</b><span>ligadas aos anúncios</span></div><i aria-hidden="true">→</i><div class="dq-it"><b>R$ 1,9 mi</b><span>de lucro bruto</span></div></div>
     <div class="stats">
       <div class="stat"><span class="n">7 vendas</span><span class="t">diretamente relacionadas aos anúncios digitais</span></div>
       <div class="stat so-desk"><span class="n">R$ 1,9 mi</span><span class="t">de lucro bruto nessas 7 vendas</span></div>
@@ -648,6 +661,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="seg-cab"><span class="seg-num" aria-hidden="true">03</span><div><p class="seg-nome">E-commerce</p><p class="seg-sub">Loja de eletrônica · Google Ads e Meta Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="case-eletronica-t">R$ 302 mil em vendas vindas de anúncios, com R$ 69 mil investidos.</h2>
       <p>Só as vendas que vieram do tráfego pago (Google pago e Meta), de 1º de janeiro a 27 de dezembro de 2026, contra o mesmo período de 2025. Dados do Google Analytics 4.</p></div></div>
+    <div class="dq"><div class="dq-it"><b>R$ 69 mil</b><span>investidos em Google e Meta</span></div><i aria-hidden="true">→</i><div class="dq-it"><b>R$ 301.648</b><span>em vendas do tráfego pago</span></div><i aria-hidden="true">→</i><div class="dq-it"><b>R$ 4,36</b><span>vendidos por R$ 1 investido</span></div></div>
     <div class="stats">
       <div class="stat"><span class="n">R$ 301.648</span><span class="t">em vendas do tráfego pago (2025: R$ 192.048, +57,1%)</span></div>
       <div class="stat"><span class="n">1.783</span><span class="t">pedidos do tráfego pago (2025: 1.334, +33,7%)</span></div>
@@ -736,6 +750,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="seg-cab"><span class="seg-num" aria-hidden="true">04</span><div><p class="seg-nome">E-commerce</p><p class="seg-sub">Loja de miniaturas · Google Ads e Meta Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="case-miniaturas-t">R$ 238 mil em vendas vindas de anúncios, com R$ 49,7 mil investidos.</h2>
       <p>Loja virtual de miniaturas, de agosto de 2025 a 27 de dezembro de 2026. Só as vendas atribuídas aos anúncios pagos.</p></div></div>
+    <div class="dq"><div class="dq-it"><b>R$ 49,7 mil</b><span>investidos em Google e Meta</span></div><i aria-hidden="true">→</i><div class="dq-it"><b>R$ 238 mil</b><span>em vendas atribuídas aos anúncios</span></div><i aria-hidden="true">→</i><div class="dq-it"><b>4,8x</b><span>de retorno sobre o investimento</span></div></div>
     <div class="stats auto">
       <div class="stat"><span class="n">R$ 238 mil</span><span class="t">em vendas atribuídas aos anúncios</span></div>
       <div class="stat"><span class="n">R$ 49,7 mil</span><span class="t">investidos em Google e Meta</span></div>
@@ -756,6 +771,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="seg-cab"><span class="seg-num" aria-hidden="true">05</span><div><p class="seg-nome">Saúde</p><p class="seg-sub">Psiquiatria · Google Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="case-psiquiatria-t">20 consultas em um mês, com meta de 3.</h2>
       <p>Campanha para um consultório de psiquiatria (cliente em sigilo), em outubro de 2026.</p></div></div>
+    <div class="dq"><div class="dq-it"><b>R$ 1.304,46</b><span>investidos no Google Ads</span></div><i aria-hidden="true">→</i><div class="dq-it"><b>20</b><span>consultas no mês</span></div></div>
     <div class="stats">
       <div class="stat so-desk"><span class="n">20</span><span class="t">consultas no mês, contra a meta de 3 por mês</span></div>
       <div class="stat"><span class="n">R$ 1.304,46</span><span class="t">investidos, 87% da verba de R$ 1.500</span></div>
@@ -779,6 +795,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="seg-cab"><span class="seg-num" aria-hidden="true">06</span><div><p class="seg-nome">Estética</p><p class="seg-sub">Estética facial · Meta Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="case-estetica-t">Uma clínica de estética facial, anúncios no Instagram.</h2>
       <p>Os números abaixo cobrem o período inteiro, sem escolher o melhor trecho.</p></div></div>
+<div class="dq"><div class="dq-it"><b>R$ 17.425,26</b><span>investidos em anúncios de mensagens</span></div><i aria-hidden="true">→</i><div class="dq-it"><b>2.332</b><span>conversas no direct</span></div><i aria-hidden="true">→</i><div class="dq-it"><b>R$ 7,47</b><span>custo médio por conversa</span></div></div>
 <div class="stats tres">
       <div class="stat"><span class="n">R$ 25.224,14</span><span class="t">investidos em anúncios (<span class="num">R$ 17.425,26</span> em mensagens e <span class="num">R$ 7.798,88</span> em visitas ao perfil)</span></div>
       <div class="stat"><span class="n">2.332</span><span class="t">conversas iniciadas no direct do Instagram</span></div>
@@ -814,6 +831,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="seg-cab"><span class="seg-num" aria-hidden="true">07</span><div><p class="seg-nome">Serviços especializados</p><p class="seg-sub">Extintores · Google Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="case-extintores-t">Uma empresa de extintores, uma campanha de pesquisa, <span class="num">12</span> meses no ar.</h2>
       <p>Cliente de uma cidade de grande porte, que depende de quem procura extintor no Google e escolhe quem aparece. O objetivo da campanha sempre foi um só: fazer essa pessoa entrar em contato.</p></div></div>
+<div class="dq"><div class="dq-it"><b>R$ 9,9 mil</b><span>investidos no Google Ads</span></div><i aria-hidden="true">→</i><div class="dq-it"><b>1.139</b><span>contatos recebidos</span></div><i aria-hidden="true">→</i><div class="dq-it"><b>R$ 8,73</b><span>custo médio por contato</span></div></div>
 <div class="stats">
       <div class="stat"><span class="n">R$ 9,9 mil</span><span class="t">investidos no Google Ads</span></div>
       <div class="stat"><span class="n">1.139</span><span class="t">contatos recebidos</span></div>
@@ -872,6 +890,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="seg-cab"><span class="seg-num" aria-hidden="true">08</span><div><p class="seg-nome">Serviços locais</p><p class="seg-sub">Reboque 24h · Google Ads</p></div></div>
     <div class="case-top"><div class="sec-head"><h2 id="case-reboque-t">Uma empresa de reboque <span class="num">24</span> horas, uma campanha de pesquisa, mais de <span class="num">3</span> anos no ar.</h2>
       <p>Cliente de uma cidade de grande porte, que vive de atender pedido de socorro na rua. O objetivo da campanha sempre foi um só: fazer o cliente ligar ou chamar.</p></div></div>
+<div class="dq"><div class="dq-it"><b>R$ 16,6 mil</b><span>investidos no Google Ads</span></div><i aria-hidden="true">→</i><div class="dq-it"><b>1.590</b><span>contatos recebidos</span></div><i aria-hidden="true">→</i><div class="dq-it"><b>R$ 10,43</b><span>custo médio por contato</span></div></div>
 <div class="stats">
   <div class="stat"><span class="n">R$ 16,6 mil</span><span class="t">investidos no Google Ads</span></div>
   <div class="stat"><span class="n">1.590</span><span class="t">contatos recebidos</span></div>
