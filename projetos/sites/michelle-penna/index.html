@@ -159,6 +159,7 @@ html{scroll-behavior:smooth}
 .moldura:fullscreen .m-tela{height:auto;flex:1;min-height:0}
 .papel{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:12px;padding:18px 22px;margin:0 0 18px}
 .papel b{font-weight:600}
+.papel-fim{margin:32px 0 0}
 .escopo{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .escopo li{font-size:.78rem;padding:4px 10px;border-radius:999px;background:var(--soft)}
 @media (max-width:820px){.papel{grid-template-columns:1fr;gap:16px}}
@@ -211,7 +212,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <button class="v-btn" type="button" data-tela-cheia="moldura">Ver em tela cheia</button>
       </div>
     </div>
-    <div class="papel">
+    <figure class="moldura" id="moldura">
+      <div class="m-bar" aria-hidden="true"><i></i><i></i><i></i><span>skaleonline · michelle penna</span></div>
+      <div class="m-tela" tabindex="0" aria-label="Página inteira da landing page da Dra. Michelle Penna. Role para ver.">
+        <img src="/assets/img/sites/michelle-penna-pagina.webp" alt="Página completa da landing page Dra. Michelle Penna, do topo ao rodapé\" width="1366" height="3762" decoding="async">
+      </div>
+    </figure>
+    <p class="viewer-nota">Registro da página em setembro de 2026. Ela não está mais no ar. Role dentro da moldura para ver a página inteira.</p>
+    <div class="papel papel-fim">
       <div>
         <p class="label">Meu papel</p>
         <p><b>Desenvolvido para um parceiro.</b> Fiz a página em WordPress com Elementor: estruturação das seções, montagem do layout, adaptação responsiva para computador, tablet e celular e acabamento visual, até a página ir ao ar.</p>
@@ -221,13 +229,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <ul class="escopo"><li>Tratamentos em destaque</li><li>Conteúdo sobre HPV</li><li>Apresentação da médica</li><li>Endereço com mapa</li><li>Horário de atendimento</li><li>Agendamento de consulta</li></ul>
       </div>
     </div>
-    <figure class="moldura" id="moldura">
-      <div class="m-bar" aria-hidden="true"><i></i><i></i><i></i><span>skaleonline · michelle penna</span></div>
-      <div class="m-tela" tabindex="0" aria-label="Página inteira da landing page da Dra. Michelle Penna. Role para ver.">
-        <img src="/assets/img/sites/michelle-penna-pagina.webp" alt="Página completa da landing page Dra. Michelle Penna, do topo ao rodapé\" width="1366" height="3762" decoding="async">
-      </div>
-    </figure>
-    <p class="viewer-nota">Registro da página em setembro de 2026. Ela não está mais no ar. Role dentro da moldura para ver a página inteira.</p>
   </div>
 </main>
 
